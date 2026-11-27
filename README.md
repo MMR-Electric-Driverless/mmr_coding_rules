@@ -1,1 +1,1 @@
-# mmr_coding_rules
+# coding_rules
