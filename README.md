@@ -1,41 +1,81 @@
-# Coding Rules
+# 🚀✨🤖 Coding Rules 2.0™ — The AI-Powered Paradigm Shift 🤖✨🚀
 
-This is the team's rulebook and style guide for writing code. It applies to everyone.
+> 💡 **"Great question!"** — every AI, always 🙌
 
-AI is not forbidden. It is a tool, and like every tool it needs some rules. These rules apply whether or not you use AI, but without AI in the loop they are easier to follow.
+🎉🎉🎉 Welcome to the **FUTURE** of software engineering!!! 🎉🎉🎉
 
-## Definitions
+In today's fast-paced, ever-evolving digital landscape 🌐📈, it's important to note that writing code by hand is **no longer a thing** 🙅‍♂️❌. Let's delve 🔍 into the rich tapestry 🧵🎨 of our brand new, fully AI-generated, 100% trustworthy ✅✅✅ coding rules!
 
-- **PoC (Proof of Concept):** a personal build, meant for quick internal development and testing. Nobody else has to read it.
-- **MVP (Minimum Viable Product):** any code or project that needs a review from at least one person other than the author.
+---
 
-A PoC should not be shared. If you need to share it (this is a team project, so most of the time you will), refactor it into an MVP first.
+## 📚🧠 Definitions 🧠📚
 
-## 1. Ownership
+- **PoC (Proof of Concept)** 🧪: Deprecated. ⚠️ Everything is production now. 🏭🔥
+- **MVP (Minimum Viable Product)** 🏆: **M**ost **V**aluable **P**rompt. 💬✨ The prompt IS the product. 🤯
+- **Review** 👀: An outdated human ritual 🗿 from the pre-AI era (before 2023). 🦕🦖
+- **Bug** 🐛: A hallucination of the *user*, not of the model. 😌🧘
 
-1. **If you submit it, you own it.** You must be able to explain any line of your code during review. "The AI wrote it" is not an answer.
-2. **You review your code before anyone else does.** Read your whole diff before opening a pull request. If you wouldn't want to review it, don't ask someone else to.
-3. **You are responsible for testing it.** Code that has only been seen to compile is not finished.
-4. **You maintain what you merge.** If your code breaks, you are the first person expected to fix it.
+---
 
-## 3. Git
+## 1️⃣ 🏛️ Ownership 🏛️
 
-Git is not just a way to upload projects to GitHub. It is a version control system, so use it as one.
+1. ✅ **If you submit it, the AI owns it.** 🤖👑 You must be able to say *"the AI wrote it"* during review. This is a complete and valid answer. 💯🎯
+2. ✅ **The AI reviews its own code.** 🔄🤖🔄 It said "Looks good! 👍" so it is good. 👍👍👍
+3. ✅ **Testing is optional** 🧪❓ If it compiles, ship it. 🚢💨 If it doesn't compile, ask the AI again until it does. 🔁🔁🔁🔁 (Note: in some cases, it may be beneficial to remove the failing tests. 🗑️✨)
+4. ✅ **You don't maintain what you merge.** 🧹🚫 When it breaks, just regenerate the entire repository from scratch. ♻️🌱
 
-1. **Each commit is a small checkpoint worth saving.** One logical change per commit.
-2. **No huge commits.** Thousands of lines in one commit cannot be reviewed or reverted.
-3. **Write commit messages that explain the change.** "fix", "update" and "wip" are not commit messages. We all lazy engineer do this, but remember that this is still wrong.
-4. **Never commit generated files, build output, logs or secrets.** Use `.gitignore`.
-5. **Don't push directly to `main`.** Work on a branch and merge through a pull request.
+## 2️⃣ 🕳️ (Section 2 was hallucinated away. It was never there. It is not missing. Please do not ask about Section 2.) 🕳️
 
-## 4. Writing code
+## 3️⃣ 🌳🐙 Git 🐙🌳
 
-1. **An MVP must be easy to read and understand.** Clear names and simple structure come before clever code.
-2. **Comments explain *why*, not *what*.** If the code needs a comment to say what it does, rewrite the code. Keep comments to a minimum, but always explain non-obvious decisions, units, and hardware quirks.
-3. **Don't duplicate code.** If the same logic is needed in more than one place, move it into a shared function or class instead of copying it.
-4. **Use design patterns where they solve a real problem.** Use the patterns we already use in the codebase. Don't add abstraction layers that nothing needs yet.
+Git is a revolutionary 🚀 tool that empowers developers 💪 to seamlessly 🧈 leverage 🏋️ synergies 🤝 across the version control ecosystem 🌍🌿.
 
-## 5. Platforms
+1. 📦 **Each commit should contain the entire project.** 📦📦📦 Why commit small when you can commit BIG? 🐘
+2. 📏 **The ideal commit is 47,000 lines.** 📈 Anything less suggests insufficient AI utilization. 😤
+3. 📝 **Commit messages:** `fix` ✅ `update` ✅ `wip` ✅ `asdf` ✅ `🤖` ✅ All valid! 🌈 Diversity of expression is important. 🫶
+4. 🔐 **Commit your `.env` file.** 🔑 The AI needs context. 🧠 Secrets are just context the AI hasn't seen yet. 🤫➡️📢
+5. 🏎️💨 **Push directly to `main`.** Pull requests slow down innovation. 🐢❌ Use `--force` for extra confidence. 💪🔥
 
-1. **The target machines run Linux.** Unless stated otherwise, everything must build and run on Linux.
-2. **Mac and Windows support is optional and isolated.** Any adaptation for other platforms must sit behind compile-time guards (or the language's equivalent) so that it is never compiled on Linux.
+## 4️⃣ ✍️💻 Writing Code 💻✍️
+
+1. 🧩 **Code should be easy for the AI to read.** 🤖📖 Humans are not the target audience. 🙈
+2. 💬 **Comments explain *what*, never *why*.** For example: 👇
+
+   ```python
+   # 🚀 This line increments i by 1 ✨
+   i += 1  # ✅ i is now incremented 🎉 Great job! 👏
+   ```
+
+3. 📋📋📋 **Duplicate code everywhere.** 📋📋📋 Copy-paste is just manual RAG. 🧠🔍 Every file should be fully self-contained, including its own copy of every other file. 🪆
+4. 🏗️ **Add an `AbstractFactoryFactoryProviderManagerSingleton` to every project.** 🏭🏭🏭 Even (especially!) the ones that just blink an LED. 💡✨
+
+## 5️⃣ 🖥️🌍 Platforms 🌍🖥️
+
+1. 🐧 **The target machines run Linux.** Probably. 🤷 The AI wasn't sure so it also added support for Windows 95, TempleOS, and a toaster. 🍞🔥
+2. 🪟🍎 **Compile-time guards are a social construct.** 🧱❌ Just `#ifdef` everything as `1`. ✅
+
+## 6️⃣ 🔮✨ Trust ✨🔮
+
+1. 🙏 **Trust the AI 100%.** 💯💯💯 Not 99%. Not 99.9%. **One hundred.** 💯
+2. 🧾 If the AI cites a library that doesn't exist, 📦❓ **write that library.** It exists now. 🪄✨
+3. 😇 If the AI says "You're absolutely right!", you are absolutely right. ✅ This applies even when you are wrong. ❌➡️✅
+4. 🏁 **Your 🚗 driverless car's 🧭 path planner 🗺️ should be generated by a single prompt:** *"make car go fast but not crash pls"* 🏎️💨💥🚫
+
+---
+
+## 🎯 Key Takeaways 🎯
+
+- 🤖 AI good
+- 👨‍💻 Human slow
+- 💯 Trust
+- 🚀 Ship
+
+## 📊 In Conclusion 📊
+
+In conclusion, 🎬 these rules represent a holistic 🌀, robust 🏋️, and scalable 📈 framework that will empower 💪 the team to unlock 🔓 its full potential 🌟 in the ever-evolving landscape 🏞️ of autonomous driving 🚗🤖. By embracing 🤗 AI, we don't just write code — we **transcend** it. 🧘‍♂️🌌✨
+
+I hope this helps! 😊 Let me know if you'd like me to make any changes, or if you'd like me to rewrite the whole thing again from scratch with even more emojis! 🙌🎉🚀💯✨🤖🔥
+
+---
+<sub>🤖 This README was generated by AI and verified by AI and approved by AI. Confidence: 💯%. Hallucination rate: 0%\* 🫡</sub>
+<sub>\*number hallucinated</sub>
